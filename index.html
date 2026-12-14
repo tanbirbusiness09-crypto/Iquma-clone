@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" href="data:,"/>
+<title>Iqama Print Service — Iqama Print, Iqama Service & Free Huroob Check | Saudi Arabia</title>
+<meta name="description" content="Iqama print, Jawazat, airport, passport, final exit and re-entry document services in Saudi Arabia, with free worker status, insurance and visa checks."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--deep:#071a10;--deep2:#0a2416;--emerald:#0e7a45;--emerald2:#0a5c34;--mint:#e7f4ec;--mint2:#d9ecdf;
+--gold:#f2a900;--gold2:#ffbf2e;--cream:#f7f9f5;--paper:#fff;--ink:#152219;--slate:#5d6d63;--line:#e2eae3;
+--shadow:0 10px 30px rgba(10,40,24,.08);--shadow2:0 18px 44px rgba(10,40,24,.14);
+--serif:"Playfair Display",Georgia,serif;--sans:"Inter","Hind Siliguri","Noto Kufi Arabic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+body.bn{font-family:"Hind Siliguri","Inter",sans-serif}body.ar{font-family:"Noto Kufi Arabic","Inter",sans-serif}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.wrap{width:min(1320px,100% - 40px);margin-inline:auto}
+h1,h2,h3,.serif{font-family:var(--serif)}body.bn h1,body.bn h2,body.bn h3,body.ar h1,body.ar h2,body.ar h3{font-family:inherit;font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;background:var(--mint);color:var(--emerald2);border:1px solid var(--mint2);padding:5px 14px;border-radius:999px;font-size:12.5px;font-weight:700;letter-spacing:.02em}
+.sec{padding:78px 0}.sec-head{text-align:center;max-width:760px;margin:0 auto 42px}
+.sec-head h2{font-size:clamp(30px,4.4vw,44px);line-height:1.12;margin:14px 0 10px;color:#10241a}
+.sec-head p{color:var(--slate);margin:0;font-size:16.5px}
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:26px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.crest{width:40px;height:44px;flex:none}
+.wordmark{font-family:var(--serif);font-size:23px;font-weight:800;letter-spacing:-.01em;color:#12241a;white-space:nowrap}
+.wordmark b{color:var(--emerald);font-weight:800}.wordmark small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:-3px}
+nav.main{display:flex;align-items:center;gap:28px;margin-inline:auto}
+nav.main>a,nav.main .drop>button{font-size:15px;font-weight:500;color:#33463a;background:none;border:0;padding:10px 2px;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+nav.main>a:hover,nav.main .drop>button:hover{color:var(--emerald)}
+.freebadge{background:#d9f2e2;color:var(--emerald2);font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px}
+.drop{position:relative}.drop-menu{position:absolute;top:calc(100% + 8px);inset-inline-start:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow2);padding:8px;min-width:250px;display:none}
+.drop.open .drop-menu{display:block}
+.drop-menu a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 12px;border-radius:9px;font-size:14.5px;font-weight:500}
+.drop-menu a:hover{background:var(--mint)}
+.hactions{display:flex;align-items:center;gap:10px;flex:none}
+.lang{position:relative}.lang>button{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;min-height:40px}
+.lang-menu{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow2);padding:6px;min-width:170px;display:none}
+.lang.open .lang-menu{display:block}
+.lang-menu button{display:flex;width:100%;justify-content:space-between;gap:12px;background:none;border:0;padding:10px 12px;border-radius:9px;font-size:14.5px;text-align:start;min-height:40px}
+.lang-menu button:hover,.lang-menu button.on{background:var(--mint);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:11px 22px;font-weight:700;font-size:15px;border:1px solid transparent;transition:.2s;min-height:44px}
+.btn-green{background:var(--emerald);color:#fff}.btn-green:hover{background:var(--emerald2)}
+.btn-ghost{background:#fff;border-color:var(--line);color:#22382b}.btn-ghost:hover{border-color:var(--emerald);color:var(--emerald)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,#e08e00);color:#231600;box-shadow:0 10px 24px rgba(242,169,0,.35)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(242,169,0,.42)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;align-items:center;justify-content:center}
+.mobile-menu{display:none;background:#fff;border-top:1px solid var(--line);padding:10px 20px 18px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px solid #eef3ee;font-weight:600;min-height:48px}
+.mobile-menu .row{display:flex;gap:10px;margin-top:14px}.mobile-menu .row .btn{flex:1}
+/* hero */
+.hero{position:relative;background:radial-gradient(1100px 560px at 85% -10%,#14402a 0%,transparent 55%),linear-gradient(160deg,#0b2818,#071a10 60%,#05130b);color:#fff;overflow:hidden}
+.hero-pattern{position:absolute;inset:0;opacity:.5;pointer-events:none}
+.hero-pattern svg{width:100%;height:100%}
+.hero-inner{position:relative;padding:88px 0 74px;max-width:820px;width:auto;margin-inline:max(20px,calc((100vw - 1320px)/2))}
+.hero h1{font-size:clamp(42px,6.4vw,72px);line-height:1.08;margin:0 0 20px;font-weight:700;letter-spacing:-.01em}
+.hero h1 .gold{color:var(--gold2);display:block}
+.hero p.lead{color:#c9d8cd;font-size:clamp(16px,2vw,19px);max-width:620px;margin:0 0 32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+.hero-ctas .btn{border-radius:10px;padding:13px 30px;font-size:15.5px}
+.btn-outline{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.hero-checks{display:flex;flex-wrap:wrap;gap:12px;max-width:700px}
+.check-pill{display:inline-flex;align-items:center;gap:9px;padding:11px 22px;border-radius:10px;border:1px solid;font-size:14.5px;font-weight:600;color:#fff;transition:.2s;min-height:44px;background:rgba(255,255,255,.03)}
+.check-pill:hover{transform:translateY(-1px);background:rgba(255,255,255,.09)}
+.check-pill .dot{width:8px;height:8px;border-radius:50%;flex:none}
+.cp-green{border-color:#2f9e68}.cp-green .dot{background:#34d399}
+.cp-teal{border-color:#2b8a9e}.cp-teal .dot{background:#22d3ee}
+.cp-blue{border-color:#3b6ea5}.cp-blue .dot{background:#60a5fa}
+.cp-indigo{border-color:#5b5bd6}.cp-indigo .dot{background:#a5b4fc}
+.cp-purple{border-color:#8b5cf6}.cp-purple .dot{background:#c4b5fd}
+.cp-red{border-color:#c0504d}.cp-red .dot{background:#fca5a5}
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:40px 0 36px;gap:20px;text-align:center}
+.stat .num{font-size:clamp(32px,4.4vw,50px);font-weight:800;color:var(--gold);line-height:1;font-family:var(--sans)}
+.stat .lbl{font-weight:700;margin-top:8px;font-size:15.5px}
+.stat .sub{color:var(--slate);font-size:13px}
+/* services link cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.link-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px;box-shadow:0 4px 16px rgba(10,40,24,.04);transition:.25s;display:block;text-align:start;width:100%}
+.link-card:hover{transform:translateY(-4px);box-shadow:var(--shadow2);border-color:var(--mint2)}
+.tile{width:50px;height:50px;border-radius:13px;background:var(--mint);display:flex;align-items:center;justify-content:center;color:var(--emerald);margin-bottom:18px}
+.tile svg{width:24px;height:24px}
+.link-card h3{margin:0 0 7px;font-size:20px;line-height:1.25;color:#12241a}
+.link-card p{margin:0;color:var(--slate);font-size:14.5px}
+/* free checks */
+.free-sec{background:#fff;border-block:1px solid var(--line)}
+.free-card{border-radius:16px;padding:26px;border:1px solid;text-align:start;width:100%;transition:.25s;display:block}
+.free-card:hover{transform:translateY(-4px);box-shadow:var(--shadow2)}
+.free-card h3{margin:0 0 6px;font-size:20px}
+.free-card p{margin:0 0 16px;color:var(--slate);font-size:14.5px}
+.free-card .go{font-weight:700;font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.fc-blue{background:#eef5ff;border-color:#d6e6fb}.fc-blue .tile{background:#dbeafe;color:#2563eb}.fc-blue .go{color:#2563eb}
+.fc-teal{background:#ecfdf9;border-color:#c9f2e4}.fc-teal .tile{background:#ccfbf1;color:#0f766e}.fc-teal .go{color:#0f766e}
+.fc-indigo{background:#eef0ff;border-color:#d9dcff}.fc-indigo .tile{background:#e0e7ff;color:#4f46e5}.fc-indigo .go{color:#4f46e5}
+.fc-purple{background:#f6f0ff;border-color:#e6d9ff}.fc-purple .tile{background:#ede9fe;color:#7c3aed}.fc-purple .go{color:#7c3aed}
+.fc-red{background:#fff1f1;border-color:#ffd9d9}.fc-red .tile{background:#fee2e2;color:#dc2626}.fc-red .go{color:#dc2626}
+.fc-green{background:#ecfdf3;border-color:#cdeed9}.fc-green .tile{background:#d1fae5;color:#047857}.fc-green .go{color:#047857}
+.fc-amber{background:#fff8e8;border-color:#fde9bd}.fc-amber .tile{background:#fef3c7;color:#b45309}.fc-amber .go{color:#b45309}
+/* paid cards */
+.paid-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 4px 16px rgba(10,40,24,.04);display:flex;flex-direction:column;transition:.25s}
+.paid-card:hover{transform:translateY(-4px);box-shadow:var(--shadow2)}
+.paid-card h3{margin:0 0 6px;font-size:20px;line-height:1.25}
+.paid-card p{margin:0 0 14px;color:var(--slate);font-size:14.5px}
+.meta{font-size:13px;color:#41544a;display:grid;gap:5px;margin-bottom:16px}
+.meta span{display:flex;gap:7px;align-items:center}.meta svg{width:15px;height:15px;color:var(--emerald);flex:none}
+.paid-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.price{background:var(--mint);color:var(--emerald2);font-family:var(--serif);font-weight:800;font-size:17px;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.req-btn{background:var(--emerald);color:#fff;border:0;border-radius:9px;padding:10px 18px;font-weight:700;font-size:14px;min-height:42px}
+.req-btn:hover{background:var(--emerald2)}
+/* why */
+.why{background:linear-gradient(180deg,#eaf5ee,#e2f0e7)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.why .ic{width:62px;height:62px;border-radius:50%;background:linear-gradient(150deg,#128a50,#0a5c34);color:#fff;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 12px 24px rgba(14,122,69,.3)}
+.why .ic svg{width:27px;height:27px}
+.why h3{margin:0 0 7px;font-size:20px}.why p{margin:0;color:var(--slate);font-size:14.5px;max-width:280px;margin-inline:auto}
+/* payment */
+.pay-card{background:#fbfdfb;border:1px solid var(--line);border-radius:16px;padding:26px}
+.pay-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.pay-head .tile{margin:0;width:44px;height:44px;border-radius:11px}
+.pay-head h3{margin:0;font-size:19px;line-height:1.2}.pay-head small{color:var(--slate);font-size:13px}
+.pay-card>p{color:var(--slate);font-size:14.5px;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;color:#33463a}
+.pay-note{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 36px;margin-top:34px;color:#41544a;font-size:14px;font-weight:600}
+.pay-note span{display:inline-flex;gap:8px;align-items:center}.pay-note svg{width:17px;height:17px;color:var(--emerald)}
+/* track */
+.track-card{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:36px;display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:center}
+.track-card h3{font-size:27px;margin:0 0 8px}.track-card p{color:var(--slate);margin:0;font-size:15px}
+.field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:#2c4034}
+.field input,.field select,.field textarea{width:100%;border:1px solid #cfdcd2;border-radius:10px;padding:12px 14px;font-size:15px;background:#fbfdfb;min-height:48px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #9fd4b6;border-color:var(--emerald)}
+.form-grid{display:grid;gap:14px}
+.notice{display:none;border-radius:12px;padding:14px 16px;font-size:14.5px;line-height:1.55}
+.notice.show{display:block}
+.notice.info{background:#fff8e8;border:1px solid #f3ddab;color:#6b4e00}
+.notice.err{background:#fff1f1;border:1px solid #f3c2c2;color:#8c1d1d}
+.notice.ok{background:var(--mint);border:1px solid var(--mint2);color:#0b4d2c}
+/* faq */
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq>button{width:100%;background:none;border:0;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:start;padding:19px 22px;font-family:var(--serif);font-size:17.5px;font-weight:700;color:#12241a;min-height:56px}
+body.bn .faq>button,body.ar .faq>button{font-family:inherit}
+.faq .chev{transition:.3s;flex:none;color:var(--slate)}
+.faq.open .chev{transform:rotate(180deg)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .38s ease}
+.faq .ans p{margin:0;padding:0 22px 20px;color:var(--slate);font-size:15px}
+/* cta */
+.cta{background:radial-gradient(800px 400px at 50% -20%,#14402a,transparent 60%),linear-gradient(160deg,#0b2818,#071a10);border-radius:22px;text-align:center;color:#fff;padding:66px 28px;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(30px,4.6vw,44px);margin:0 0 12px}
+.cta p{color:#c9d8cd;margin:0 auto 28px;max-width:560px}
+.cta .btn{padding:14px 38px;border-radius:11px;font-size:16px}
+/* footer */
+footer{background:#fff;border-top:1px solid var(--line);margin-top:78px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding:56px 0 40px}
+.foot-grid h4{font-family:var(--serif);font-size:17px;margin:0 0 16px}
+.foot-grid a{display:block;color:var(--slate);font-size:14.5px;padding:5px 0;min-height:32px}
+.foot-grid a:hover{color:var(--emerald)}
+.foot-grid a.free-link{color:var(--emerald);font-weight:600}
+.foot-blurb{color:var(--slate);font-size:14.5px;margin:14px 0 18px;max-width:300px}
+.contact-box{border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-size:14px;color:#41544a;display:grid;gap:4px;max-width:320px}
+.contact-box b{color:var(--ink)}
+.socials{display:flex;gap:9px;margin-top:16px}
+.socials a{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;padding:0}
+.socials svg{width:17px;height:17px}
+.foot-pay{border-top:1px solid var(--line);padding:20px 0;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;font-size:14px;color:var(--slate)}
+.foot-bottom{border-top:1px solid var(--line);padding:18px 0 26px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;font-size:13.5px;color:var(--slate)}
+.foot-bottom nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot-bottom a{padding:4px 0;min-height:32px;display:inline-flex;align-items:center}
+/* floating wa */
+.wa-float{position:fixed;inset-inline-end:20px;bottom:24px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(37,211,102,.45);color:#fff}
+.wa-float svg{width:30px;height:30px}
+.wa-float::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px solid rgba(37,211,102,.55);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.82);opacity:1}100%{transform:scale(1.25);opacity:0}}
+/* mobile tab bar */
+.tabbar{display:none}
+/* modal */
+.overlay{position:fixed;inset:0;background:rgba(5,20,12,.62);backdrop-filter:blur(3px);z-index:80;display:none;align-items:flex-end;justify-content:center;padding:0}
+.overlay.open{display:flex}
+.sheet{background:#fff;width:min(560px,100%);max-height:92dvh;overflow:auto;border-radius:22px 22px 0 0;padding:28px 26px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(min-width:640px){.overlay{align-items:center;padding:20px}.sheet{border-radius:22px}}
+.sheet-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:6px}
+.sheet h3{font-size:25px;margin:0;line-height:1.2}
+.sheet .sub{color:var(--slate);font-size:14.5px;margin:0 0 20px}
+.x{background:var(--mint);border:0;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;color:var(--emerald2)}
+.demo-tag{display:inline-block;background:#fff3d6;color:#8a5d00;border:1px solid #f3ddab;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+/* reveal */
+.reveal{opacity:.14;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.wa-float::after{animation:none}*{transition:none!important}}
+@media(max-width:1080px){nav.main{display:none}.burger{display:flex}.grid4{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+.wrap{width:calc(100% - 32px)}
+.hactions .btn-ghost,.hactions .btn-green{display:none}
+.lang>button{padding:7px 11px}
+.wordmark{font-size:20px}
+.hero-inner{padding:56px 0 52px;margin-inline:16px}
+.hero-ctas .btn{flex:1 1 auto}
+.check-pill{padding:10px 16px;font-size:13.5px}
+.stats-grid{grid-template-columns:repeat(2,1fr);padding:30px 0 26px}
+.grid4,.grid3{grid-template-columns:1fr}
+.why-grid{grid-template-columns:1fr 1fr;gap:30px 16px}
+.sec{padding:54px 0}
+.track-card{grid-template-columns:1fr;padding:26px 22px}
+.foot-grid{grid-template-columns:1fr;gap:28px;padding:42px 0 30px}
+body{padding-bottom:calc(66px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.wa-float{bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-end:16px;width:54px;height:54px}
+.tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:58;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 24px rgba(10,40,24,.08);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 2px 7px;font-size:11px;font-weight:600;color:#41544a;background:none;border:0;position:relative;min-height:56px}
+.tabbar svg{width:21px;height:21px}
+.tabbar a.on{color:var(--emerald)}
+.tabbar .freebadge{position:absolute;top:4px;inset-inline-end:calc(50% - 26px);font-size:9px;padding:1px 6px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#home" aria-label="Iqama Print Service home">
+      <svg class="crest" viewBox="0 0 48 52" fill="none" aria-hidden="true"><path d="M24 3 42 10v14c0 12-7.5 20.5-18 25C13.5 44.5 6 36 6 24V10L24 3Z" fill="#0a5c34"/><path d="M24 7.5 38 13v11c0 9.6-5.8 16.6-14 20.4C15.8 40.6 10 33.6 10 24V13l14-5.5Z" stroke="#f2a900" stroke-width="1.6"/><rect x="16" y="17" width="16" height="12" rx="2" fill="#fff"/><circle cx="20.5" cy="22" r="2.4" fill="#0e7a45"/><path d="M17.5 27c.8-1.8 5.2-1.8 6 0M26 20.5h4M26 24h4" stroke="#0e7a45" stroke-width="1.5" stroke-linecap="round"/><path d="M14 35.5h20" stroke="#f2a900" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="wordmark">Iqama <b>Print</b><small>Service · Demo</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <div class="drop" id="freeDrop">
+        <button type="button" aria-haspopup="true" aria-expanded="false"><span data-i18n="nav_free">Free Services</span><span class="freebadge" data-i18n="free">Free</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="drop-menu" id="freeMenu"></div>
+      </div>
+      <a href="#track" data-i18n="nav_track">Track Request</a>
+    </nav>
+    <div class="hactions">
+      <div class="lang" id="langBox">
+        <button type="button" aria-haspopup="true" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e7a45" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+          <span id="langLabel">English</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-menu" role="menu">
+          <button type="button" data-lang="en" class="on">English <span>EN</span></button>
+          <button type="button" data-lang="bn">বাংলা <span>BN</span></button>
+          <button type="button" data-lang="ar">العربية <span>AR</span></button>
+        </div>
+      </div>
+      <button class="btn btn-ghost" type="button" data-auth data-i18n="signin">Sign In</button>
+      <button class="btn btn-green" type="button" data-auth data-i18n="getstarted">Get Started</button>
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" data-i18n="nav_home">Home</a>
+    <a href="#services" data-i18n="nav_services">Services</a>
+    <a href="#free"><span data-i18n="nav_free">Free Services</span><span class="freebadge" data-i18n="free">Free</span></a>
+    <a href="#track" data-i18n="nav_track">Track Request</a>
+    <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    <div class="row"><button class="btn btn-ghost" type="button" data-auth data-i18n="signin">Sign In</button><button class="btn btn-green" type="button" data-auth data-i18n="getstarted">Get Started</button></div>
+  </div>
+</header>
+
+<main id="home">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-pattern" aria-hidden="true">
+    <svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 1440 640">
+      <defs><pattern id="geo" width="96" height="96" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#c9a227" stroke-opacity=".28" stroke-width="1.2">
+          <rect x="24" y="24" width="48" height="48"/><rect x="24" y="24" width="48" height="48" transform="rotate(45 48 48)"/>
+          <circle cx="48" cy="48" r="9"/><path d="M0 48h24M72 48h24M48 0v24M48 72v24"/>
+        </g></pattern></defs>
+      <rect x="760" y="-80" width="760" height="800" fill="url(#geo)" transform="rotate(18 1140 320)"/>
+      <path d="M700 640 1280 60M820 640 1400 60" stroke="#c9a227" stroke-opacity=".35" stroke-width="2"/>
+      <circle cx="1240" cy="130" r="180" fill="none" stroke="#2f9e68" stroke-opacity=".18" stroke-width="1.5"/>
+      <circle cx="1240" cy="130" r="120" fill="none" stroke="#c9a227" stroke-opacity=".2" stroke-width="1.2"/>
+    </svg>
+  </div>
+  <div class="wrap hero-inner">
+    <h1><span data-i18n="hero1">Government Document</span><span class="gold" data-i18n="hero2">Services Online</span></h1>
+    <p class="lead" data-i18n="hero_lead">Request Iqama, Jawazat, Airport, Passport, Final Exit and Re-Entry document services from home — clear steps, careful handling, and support in your language.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#services" data-i18n="browse">Browse Services</a>
+      <a class="btn btn-outline" href="#track" data-i18n="nav_track">Track Request</a>
+    </div>
+    <div class="hero-checks" id="heroChecks"></div>
+  </div>
+</section>
+
+<!-- STATS (demo placeholders) -->
+<section class="stats"><div class="wrap stats-grid">
+  <div class="stat reveal"><div class="num">—</div><div class="lbl" data-i18n="st1">Services Delivered</div><div class="sub" data-i18n="st1s">demo figure to be added</div></div>
+  <div class="stat reveal"><div class="num">—</div><div class="lbl" data-i18n="st2">Registered Users</div><div class="sub" data-i18n="st2s">across Saudi Arabia</div></div>
+  <div class="stat reveal"><div class="num">—</div><div class="lbl" data-i18n="st3">Satisfaction Rate</div><div class="sub" data-i18n="st3s">from customer feedback</div></div>
+  <div class="stat reveal"><div class="num">—</div><div class="lbl" data-i18n="st4">Avg. Delivery Time</div><div class="sub" data-i18n="st4s">for standard services</div></div>
+</div></section>
+
+<!-- OUR SERVICES -->
+<section class="sec" id="services"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow" data-i18n="svc_eye">What we do</span><h2 data-i18n="svc_h">Our Services</h2><p data-i18n="svc_p">Choose from our range of document services for residents and workers in Saudi Arabia.</p></div>
+  <div class="grid4" id="linkGrid"></div>
+</div></section>
+
+<!-- FREE CHECKS -->
+<section class="sec free-sec" id="free"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow" data-i18n="free_eye">No charge · No sign-up</span><h2 data-i18n="free_h">Free Status Checks</h2><p data-i18n="free_p">Start a free check in a few taps. Enter your Iqama, border or passport number and we will guide you to the next step.</p></div>
+  <div class="grid4" id="freeGrid"></div>
+</div></section>
+
+<!-- PAID PRINT SERVICES -->
+<section class="sec" id="print"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow" data-i18n="print_eye">Document prints</span><h2 data-i18n="print_h">Print &amp; Information Services</h2><p data-i18n="print_p">Prices are demo placeholders for now — send a request and the final price will be confirmed with you before any payment.</p></div>
+  <div class="grid4" id="paidGrid"></div>
+</div></section>
+
+<!-- TRACK -->
+<section class="sec" id="track" style="padding-top:10px"><div class="wrap">
+  <div class="track-card reveal">
+    <div><span class="eyebrow" data-i18n="track_eye">Already requested?</span>
+      <h3 style="margin-top:12px" data-i18n="track_h">Track Your Request</h3>
+      <p data-i18n="track_p">Enter the request ID you received and the phone number you used, and we will show you where your document stands.</p></div>
+    <form class="form-grid" id="trackForm" novalidate>
+      <div class="field"><label for="trackId" data-i18n="track_id">Request ID</label><input id="trackId" placeholder="e.g. REQ-1001" autocomplete="off"></div>
+      <div class="field"><label for="trackPhone" data-i18n="phone">Phone / WhatsApp number</label><input id="trackPhone" inputmode="tel" placeholder="05x xxx xxxx" autocomplete="tel"></div>
+      <div class="notice" id="trackNotice" role="status"></div>
+      <button class="btn btn-green" type="submit" data-i18n="track_btn">Track Request</button>
+    </form>
+  </div>
+</div></section>
+
+<!-- WHY -->
+<section class="sec why"><div class="wrap">
+  <div class="sec-head reveal"><h2 data-i18n="why_h">Why Choose Us</h2></div>
+  <div class="why-grid" id="whyGrid"></div>
+</div></section>
+
+<!-- PAYMENT -->
+<section class="sec" style="background:#fff"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow" data-i18n="pay_eye">Safe, simple &amp; clear</span><h2 data-i18n="pay_h">Payment Methods</h2>
+  <p data-i18n="pay_p">Flexible ways to pay for expats and families in Saudi Arabia, Bangladesh, India and beyond. The available options for your order are confirmed before you pay.</p></div>
+  <div class="grid3" id="payGrid"></div>
+  <div class="pay-note reveal" id="payNote"></div>
+</div></section>
+
+<!-- FAQ -->
+<section class="sec" id="faq"><div class="wrap">
+  <div class="sec-head reveal"><span class="eyebrow" data-i18n="faq_eye">Got questions?</span><h2 data-i18n="faq_h">Frequently Asked Questions</h2>
+  <p data-i18n="faq_p">Everything you need to know about our services, free checks, processing times and payment options.</p></div>
+  <div class="faq-list" id="faqList"></div>
+</div></section>
+
+<!-- CTA -->
+<section style="padding-bottom:6px"><div class="wrap">
+  <div class="cta reveal">
+    <h2 data-i18n="cta_h">Ready to Get Started?</h2>
+    <p data-i18n="cta_p">Pick a service, send your details, and our team will confirm the price and next step with you directly.</p>
+    <a class="btn btn-gold" href="#services" data-i18n="getstarted">Get Started</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a class="brand" href="#home"><svg class="crest" viewBox="0 0 48 52" fill="none" aria-hidden="true"><path d="M24 3 42 10v14c0 12-7.5 20.5-18 25C13.5 44.5 6 36 6 24V10L24 3Z" fill="#0a5c34"/><path d="M24 7.5 38 13v11c0 9.6-5.8 16.6-14 20.4C15.8 40.6 10 33.6 10 24V13l14-5.5Z" stroke="#f2a900" stroke-width="1.6"/><rect x="16" y="17" width="16" height="12" rx="2" fill="#fff"/><circle cx="20.5" cy="22" r="2.4" fill="#0e7a45"/><path d="M17.5 27c.8-1.8 5.2-1.8 6 0M26 20.5h4M26 24h4" stroke="#0e7a45" stroke-width="1.5" stroke-linecap="round"/><path d="M14 35.5h20" stroke="#f2a900" stroke-width="2" stroke-linecap="round"/></svg><span class="wordmark">Iqama <b>Print</b><small>Service · Demo</small></span></a>
+      <p class="foot-blurb" data-i18n="foot_blurb">Document print and status-check help for Saudi residents and workers, in English, বাংলা and العربية.</p>
+      <div class="contact-box">
+        <span><b data-i18n="foot_loc">Saudi Arabia</b> · <span data-i18n="foot_city">City / address to be added</span></span>
+        <span>WhatsApp: <b>+966 5x xxx xxxx</b> <span data-i18n="demo">Demo</span></span>
+        <span>Email: <b>support@example.com</b></span>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook" style="background:#1877f2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7Z"/></svg></a>
+        <a href="#" aria-label="Instagram" style="background:linear-gradient(45deg,#f59e0b,#ec4899,#8b5cf6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="TikTok" style="background:#111"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.3 1.9 3.8 4.2 4v3c-1.6 0-3-.5-4.2-1.3v6.6c0 3.4-2.4 5.7-5.6 5.7A5.5 5.5 0 0 1 5.4 15c0-3.2 2.6-5.6 6-5.4v3.1c-1.6-.3-3 .8-3 2.3 0 1.3 1 2.3 2.4 2.3 1.5 0 2.6-1.1 2.6-2.9V3h3.1Z"/></svg></a>
+        <a href="#" aria-label="WhatsApp" style="background:#25d366"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+        <a href="#" aria-label="YouTube" style="background:#e62117"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></a>
+      </div>
+    </div>
+    <div><h4 data-i18n="nav_services">Services</h4><div id="footServices"></div></div>
+    <div><h4 data-i18n="foot_account">Account</h4>
+      <a href="#" data-auth data-i18n="foot_my">My Account</a><a href="#" data-auth data-i18n="foot_dash">Dashboard</a>
+      <a href="#track" data-i18n="nav_track">Track Request</a><a href="#faq" data-i18n="foot_support">Support</a></div>
+    <div><h4 data-i18n="foot_legal">Legal</h4>
+      <a href="#faq" data-i18n="foot_refund">Refund Policy</a><a href="#faq" data-i18n="foot_privacy">Privacy Policy</a><a href="#faq" data-i18n="foot_terms">Terms of Service</a></div>
+  </div>
+  <div class="foot-pay">
+    <span><b style="color:var(--ink)" data-i18n="foot_pay">Payment options:</b> Visa · MasterCard · mada · STC Pay · UPI · bKash · Nagad · Net Banking</span>
+    <span class="chips"><span class="chip">VISA</span><span class="chip">MasterCard</span><span class="chip">mada</span><span class="chip">UPI</span><span class="chip">bKash</span><span class="chip">Nagad</span></span>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="year"></span> Iqama Print Service (<span data-i18n="demo">Demo</span>). <span data-i18n="rights">All rights reserved.</span></span>
+    <nav><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">WhatsApp</a><a href="#">YouTube</a><a href="#faq" data-i18n="foot_privacy">Privacy Policy</a><a href="#faq" data-i18n="foot_terms">Terms of Service</a></nav>
+  </div>
+</div></footer>
+
+<a class="wa-float" href="#" id="waFloat" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+
+<nav class="tabbar" aria-label="Mobile">
+  <a href="#home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg><span data-i18n="nav_home">Home</span></a>
+  <a href="#services"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg><span data-i18n="nav_services">Services</span></a>
+  <a href="#free"><span class="freebadge" data-i18n="free">Free</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span data-i18n="tab_free">Free Check</span></a>
+  <a href="#track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-i18n="tab_track">Track</span></a>
+  <button type="button" data-auth><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.2 4.2-4.8 7.5-4.8s6.1 1.6 7.5 4.8"/></svg><span data-i18n="signin">Sign In</span></button>
+</nav>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet">
+    <span class="demo-tag" data-i18n="demo_tag">Demo — details to be added</span>
+    <div class="sheet-head"><h3 id="sheetTitle">Service</h3>
+      <button class="x" id="sheetClose" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <p class="sub" id="sheetSub"></p>
+    <form class="form-grid" id="sheetForm" novalidate>
+      <div class="field" id="idTypeWrap"><label for="idType" data-i18n="id_type">ID type</label>
+        <select id="idType"><option value="Iqama" data-i18n="id_iqama">Iqama number</option><option value="Border" data-i18n="id_border">Border number</option><option value="Passport" data-i18n="id_passport">Passport number</option></select></div>
+      <div class="field"><label for="idNumber" data-i18n="id_number">Number</label><input id="idNumber" autocomplete="off" placeholder="2xxxxxxxxx"></div>
+      <div class="field"><label for="reqPhone" data-i18n="phone">Phone / WhatsApp number</label><input id="reqPhone" inputmode="tel" autocomplete="tel" placeholder="05x xxx xxxx"></div>
+      <div class="field"><label for="reqNote" data-i18n="note">Note (optional)</label><textarea id="reqNote" rows="2"></textarea></div>
+      <div class="notice" id="sheetNotice" role="status"></div>
+      <button class="btn btn-green" type="submit" id="sheetSubmit" style="width:100%"></button>
+      <button class="btn btn-ghost" type="button" id="copyBtn" style="width:100%;display:none" data-i18n="copy">Copy request details</button>
+    </form>
+  </div>
+</div>
+
+<script>
+var ICONS={
+id:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8" cy="11" r="2.2"/><path d="M5.2 16.4c.7-1.5 4.9-1.5 5.6 0M14.5 9.5h4M14.5 13h4"/></svg>',
+phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h4l1.5 5-2.3 1.7a13 13 0 0 0 5.6 5.6l1.7-2.3 5 1.5v4a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3 5.7 2 2 0 0 1 5 3.5Z"/></svg>',
+printer:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V3.5h10V8"/><rect x="3.5" y="8" width="17" height="8" rx="2"/><path d="M7 13.5h10V20a.5.5 0 0 1-.5.5h-9A.5.5 0 0 1 7 20Z"/></svg>',
+plane:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5 3 11l1.5-1.5L11 11l3.7-6.2c.8-1.3 2.8-1.6 3.9-.5 1 1 .8 2.8-.4 3.8L12 12l1 6.5L11.5 20l-1-6.5Z"/></svg>',
+book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-1.8-1.4-4-2-7.5-2v14c3.5 0 5.7.6 7.5 2 1.8-1.4 4-2 7.5-2V4c-3.5 0-5.7.6-7.5 2Zm0 0v14"/></svg>',
+shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.5v5c0 4.8 3 8.4 7 10 4-1.6 7-5.2 7-10v-5L12 3Z"/><path d="m9 11.5 2.2 2.2L15.5 9.5"/></svg>',
+clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
+checkdoc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8L19 7.5V21a.5.5 0 0 1-.5.5h-12A.5.5 0 0 1 6 21Z"/><path d="M14 2.5v5h5M9 14.5l2 2 4-4.5"/></svg>',
+headset:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6.5" rx="1.8"/><rect x="17" y="13" width="4" height="6.5" rx="1.8"/><path d="M19 19.5c0 1.7-1.6 2.5-4 2.5h-2"/></svg>',
+heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15.4 3.5 9.6A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.5 2.9c0 5.8-8.5 10.9-8.5 10.9Z"/></svg>',
+card:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></svg>',
+search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>',
+globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>',
+exit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h5a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-5M3 12h11M10.5 7.5 15 12l-4.5 4.5"/></svg>',
+bolt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M13 2.5 4.5 13.5H11L9.8 21.5 18.5 10H12L13 2.5Z"/></svg>',
+bank:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5.5L21 9M5 9v9M9.7 9v9M14.3 9v9M19 9v9M3 20.5h18"/></svg>',
+wallet:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H19v3H6.5A2.5 2.5 0 0 0 4 9.5v8A2.5 2.5 0 0 0 6.5 20H20a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1H6.5"/><circle cx="16.8" cy="15" r="1.2" fill="currentColor"/></svg>',
+mobile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.8 18.8h2.4"/></svg>',
+stamp:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a2.5 2.5 0 0 1 2.5 2.5c0 2.4-1 3.4-1 5.5h-3c0-2.1-1-3.1-1-5.5A2.5 2.5 0 0 1 12 3ZM5 15.5h14V19a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19Z"/></svg>'
+};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* ---------- data (demo content — easy to replace) ---------- */
+var FREE=[
+ {id:'worker',icon:'search',cls:'fc-green',cp:'cp-green',t:{en:'Worker / Huroob Status Check',bn:'ওয়ার্কার / হুরুব স্ট্যাটাস চেক',ar:'فحص حالة العامل / هروب'},d:{en:'See whether a worker is reported absent (huroob) or still active.',bn:'কর্মী হুরুব (অনুপস্থিত রিপোর্ট) আছে কি না, নাকি সক্রিয় আছে জানুন।',ar:'تحقق مما إذا كان العامل مبلغًا عنه هروبًا أم ما زال نشطًا.'}},
+ {id:'insurance',icon:'heart',cls:'fc-teal',cp:'cp-teal',t:{en:'Health Insurance Check',bn:'স্বাস্থ্য বীমা চেক',ar:'فحص التأمين الصحي'},d:{en:'Check if health insurance is active and when it expires.',bn:'স্বাস্থ্য বীমা চালু আছে কি না ও মেয়াদ কবে শেষ জানুন।',ar:'تحقق من سريان التأمين الصحي وتاريخ انتهائه.'}},
+ {id:'payment',icon:'card',cls:'fc-blue',cp:'cp-blue',t:{en:'Payment Status Check',bn:'পেমেন্ট স্ট্যাটাস চেক',ar:'فحص حالة الدفع'},d:{en:'Check government fee payments linked to your Iqama.',bn:'ইকামার সাথে যুক্ত সরকারি ফি পরিশোধের অবস্থা দেখুন।',ar:'تحقق من مدفوعات الرسوم الحكومية المرتبطة بإقامتك.'}},
+ {id:'wafid',icon:'checkdoc',cls:'fc-amber',cp:'cp-green',t:{en:'Wafid Medical Check',bn:'ওয়াফিদ মেডিকেল চেক',ar:'فحص وافد الطبي'},d:{en:'Check the result of a Wafid (GAMCA) medical examination.',bn:'ওয়াফিদ (GAMCA) মেডিকেল পরীক্ষার ফলাফল দেখুন।',ar:'تحقق من نتيجة الفحص الطبي لوافد.'}},
+ {id:'mofa',icon:'stamp',cls:'fc-purple',cp:'cp-purple',t:{en:'MOFA Visa Check',bn:'MOFA ভিসা চেক',ar:'فحص تأشيرة الخارجية'},d:{en:'Check a visa application through the Ministry of Foreign Affairs.',bn:'পররাষ্ট্র মন্ত্রণালয়ের মাধ্যমে ভিসা আবেদনের অবস্থা দেখুন।',ar:'تحقق من طلب التأشيرة عبر وزارة الخارجية.'}},
+ {id:'exit',icon:'exit',cls:'fc-indigo',cp:'cp-indigo',t:{en:'Exit & Re-entry Check',bn:'এক্সিট ও রি-এন্ট্রি চেক',ar:'فحص الخروج والعودة'},d:{en:'Check exit & re-entry visa validity and return deadline.',bn:'এক্সিট ও রি-এন্ট্রি ভিসার মেয়াদ ও ফেরার শেষ তারিখ জানুন।',ar:'تحقق من صلاحية تأشيرة الخروج والعودة وآخر موعد للرجوع.'}},
+ {id:'visit',icon:'globe',cls:'fc-red',cp:'cp-red',t:{en:'Visit Visa Check',bn:'ভিজিট ভিসা চেক',ar:'فحص تأشيرة الزيارة'},d:{en:'Check visit visa status, validity and remaining days.',bn:'ভিজিট ভিসার অবস্থা, মেয়াদ ও বাকি দিন জানুন।',ar:'تحقق من حالة تأشيرة الزيارة وصلاحيتها والأيام المتبقية.'}}
+];
+var PAID=[
+ {id:'withdraw',icon:'id',t:'Withdraw Iqama Number',d:'Find your Iqama number using your verified personal details.',need:'Passport / border number'},
+ {id:'sponsor',icon:'phone',t:'Sponsor / Company Contact',d:'Get the contact details of your sponsor or company.',need:'Iqama number'},
+ {id:'tarheel',icon:'printer',t:'Tarheel Print',d:'Tarheel (deportation centre) details document print.',need:'Iqama / border number'},
+ {id:'airport',icon:'plane',t:'Airport Print',d:'Airport travel information document for your trip.',need:'Iqama / passport number'},
+ {id:'hudood',icon:'printer',t:'Hudood Jawazat Print',d:'Jawazat border (Hudood) details document print.',need:'Iqama / border number'},
+ {id:'malomat',icon:'book',t:'Passport Malomat',d:'Complete passport information (Malomat) print.',need:'Passport number'},
+ {id:'marhal',icon:'printer',t:'Marhal Print',d:'Marhal details document print for deportation cases.',need:'Iqama / border number'},
+ {id:'matloob-id',icon:'search',t:'Matloob ID Status Print',d:'Matloob (wanted) status print by ID number.',need:'Iqama number'},
+ {id:'matloob',icon:'printer',t:'Matloob Status Print',d:'Matloob status document print with full details.',need:'Iqama / passport number'},
+ {id:'final-exit',icon:'exit',t:'Final Exit Status Print',d:'Final exit status check document print.',need:'Iqama number'},
+ {id:'jawazat',icon:'stamp',t:'Jawazat Print',d:'Jawazat information print for residents and dependents.',need:'Iqama number'},
+ {id:'iqama-print',icon:'id',t:'Iqama Print',d:'Iqama details print for work, bank and official use.',need:'Iqama number'}
+];
+var WHY=[
+ {icon:'shield',t:{en:'Secure & Private',bn:'নিরাপদ ও গোপনীয়',ar:'آمن وخاص'},d:{en:'Your documents and numbers are handled carefully and never shared.',bn:'আপনার কাগজপত্র ও নম্বর যত্নে রাখা হয়, কারো সাথে শেয়ার করা হয় না।',ar:'نتعامل مع مستنداتك وأرقامك بعناية ولا نشاركها مع أحد.'}},
+ {icon:'clock',t:{en:'Fast Processing',bn:'দ্রুত প্রসেসিং',ar:'معالجة سريعة'},d:{en:'Most standard requests are completed within a short time.',bn:'বেশিরভাগ সাধারণ অনুরোধ অল্প সময়েই সম্পন্ন হয়।',ar:'تُنجز معظم الطلبات العادية في وقت قصير.'}},
+ {icon:'checkdoc',t:{en:'Checked Before Delivery',bn:'ডেলিভারির আগে যাচাই',ar:'التحقق قبل التسليم'},d:{en:'Every document is reviewed before it is sent to you.',bn:'প্রতিটি ডকুমেন্ট পাঠানোর আগে যাচাই করে নেওয়া হয়।',ar:'تتم مراجعة كل مستند قبل إرساله إليك.'}},
+ {icon:'headset',t:{en:'Support in Your Language',bn:'আপনার ভাষায় সাপোর্ট',ar:'دعم بلغتك'},d:{en:'Help in English, বাংলা and العربية whenever you need it.',bn:'প্রয়োজনে ইংরেজি, বাংলা ও আরবিতে সাহায্য পাবেন।',ar:'مساعدة بالإنجليزية والبنغالية والعربية متى احتجتها.'}}
+];
+var PAY=[
+ {icon:'card',cls:'fc-green',t:'Credit & Debit Cards',s:'Domestic & international',d:'Pay by card where available. Card options for your order are confirmed before payment.',chips:['Visa','MasterCard','RuPay','Maestro / Amex']},
+ {icon:'mobile',cls:'fc-teal',t:'UPI & QR Instant Pay',s:'India & NRIs (INR)',d:'Pay in Indian Rupees with any UPI app or QR scanner, where supported.',chips:['UPI','Google Pay','PhonePe','Paytm / BHIM']},
+ {icon:'bolt',cls:'fc-red',t:'bKash, Nagad & Rocket',s:'Bangladesh mobile banking (BDT)',d:'Pay from Bangladesh with mobile banking in Bangladeshi Taka.',chips:['bKash','Nagad','Rocket','Upay']},
+ {icon:'bank',cls:'fc-blue',t:'Net Banking',s:'Bank account transfer',d:'Pay directly from your bank account through internet banking.',chips:['Bank Transfer','50+ Banks']},
+ {icon:'wallet',cls:'fc-green',t:'Saudi Payments (SAR)',s:'Inside Saudi Arabia',d:'Local options for Saudi Riyal payments and bank transfer.',chips:['mada','STC Pay','Urpay','Bank Transfer']},
+ {icon:'globe',cls:'fc-purple',t:'Multi-Currency',s:'SAR · INR · BDT · USD',d:'Prices can be quoted in the currency that suits you best.',chips:['SAR','INR','BDT','USD']}
+];
+var FAQ=[
+ ['What is this Iqama print service?','We help residents and workers in Saudi Arabia get document prints and information — such as Iqama, Jawazat, airport, passport Malomat, final exit and re-entry prints — without visiting an office. You send your details, we confirm the price, and the document is delivered to you digitally.'],
+ ['How long does document processing take?','Most standard prints are completed quickly, often within the same day. Some services depend on government systems, so the expected time for your specific request is confirmed with you before you pay.'],
+ ['How much does a print cost?','Prices shown on this demo site are placeholders (— SAR). The exact price for your service is always confirmed with you first, and you only pay after you agree.'],
+ ['What details do I need to provide?','Usually your Iqama number, border number or passport number, plus a phone/WhatsApp number so we can reach you. Each service card lists exactly what is needed.'],
+ ['What is a huroob (worker status) check?','A huroob check shows whether a worker has been reported absent by their sponsor. You can start this check for free from the Free Status Checks section above.'],
+ ['Can I check my health insurance for free?','Yes. The health insurance check is one of our free checks — enter your Iqama or border number to start.'],
+ ['How do I track my document request?','Use the Track Request section with the request ID you received and your phone number. If you do not have an ID yet, message us and we will help you find your request.'],
+ ['What payment methods can I use?','Depending on your location, options can include cards, mada, STC Pay, UPI, bKash, Nagad and bank transfer. The options available for your order are confirmed before payment.'],
+ ['Is my personal information safe?','Your numbers and documents are used only to complete your request and are not shared with third parties. Please only share the details a service actually needs.'],
+ ['What if my request cannot be completed?','If a document cannot be produced, we will tell you clearly and discuss the next step, including a refund where payment was already made for that request.']
+];
+var I18N={
+en:{nav_home:'Home',nav_services:'Services',nav_free:'Free Services',nav_track:'Track Request',nav_faq:'FAQ',free:'Free',signin:'Sign In',getstarted:'Get Started',hero1:'Government Document',hero2:'Services Online',hero_lead:'Request Iqama, Jawazat, Airport, Passport, Final Exit and Re-Entry document services from home — clear steps, careful handling, and support in your language.',browse:'Browse Services',st1:'Services Delivered',st1s:'demo figure to be added',st2:'Registered Users',st2s:'across Saudi Arabia',st3:'Satisfaction Rate',st3s:'from customer feedback',st4:'Avg. Delivery Time',st4s:'for standard services',svc_eye:'What we do',svc_h:'Our Services',svc_p:'Choose from our range of document services for residents and workers in Saudi Arabia.',free_eye:'No charge · No sign-up',free_h:'Free Status Checks',free_p:'Start a free check in a few taps. Enter your Iqama, border or passport number and we will guide you to the next step.',print_eye:'Document prints',print_h:'Print & Information Services',print_p:'Prices are demo placeholders for now — send a request and the final price will be confirmed with you before any payment.',track_eye:'Already requested?',track_h:'Track Your Request',track_p:'Enter the request ID you received and the phone number you used, and we will show you where your document stands.',track_id:'Request ID',phone:'Phone / WhatsApp number',track_btn:'Track Request',why_h:'Why Choose Us',pay_eye:'Safe, simple & clear',pay_h:'Payment Methods',pay_p:'Flexible ways to pay for expats and families in Saudi Arabia, Bangladesh, India and beyond. The available options for your order are confirmed before you pay.',faq_eye:'Got questions?',faq_h:'Frequently Asked Questions',faq_p:'Everything you need to know about our services, free checks, processing times and payment options.',cta_h:'Ready to Get Started?',cta_p:'Pick a service, send your details, and our team will confirm the price and next step with you directly.',foot_blurb:'Document print and status-check help for Saudi residents and workers, in English, বাংলা and العربية.',foot_loc:'Saudi Arabia',foot_city:'City / address to be added',demo:'Demo',foot_account:'Account',foot_my:'My Account',foot_dash:'Dashboard',foot_support:'Support',foot_legal:'Legal',foot_refund:'Refund Policy',foot_privacy:'Privacy Policy',foot_terms:'Terms of Service',foot_pay:'Payment options:',rights:'All rights reserved.',tab_free:'Free Check',tab_track:'Track',demo_tag:'Demo — details to be added',id_type:'ID type',id_iqama:'Iqama number',id_border:'Border number',id_passport:'Passport number',id_number:'Number',note:'Note (optional)',copy:'Copy request details',check_now:'Check free',request_now:'Request Now',need:'Needs',time:'Processing time confirmed on request',price_req:'Price on request'},
+bn:{nav_home:'হোম',nav_services:'সার্ভিস',nav_free:'ফ্রি সার্ভিস',nav_track:'রিকোয়েস্ট ট্র্যাক',nav_faq:'প্রশ্নোত্তর',free:'ফ্রি',signin:'সাইন ইন',getstarted:'শুরু করুন',hero1:'সরকারি ডকুমেন্ট',hero2:'সার্ভিস অনলাইনে',hero_lead:'ঘরে বসেই ইকামা, জাওয়াজাত, এয়ারপোর্ট, পাসপোর্ট, ফাইনাল এক্সিট ও রি-এন্ট্রি ডকুমেন্ট সার্ভিসের অনুরোধ করুন — সহজ ধাপ, যত্নে কাজ, আর আপনার ভাষায় সাপোর্ট।',browse:'সার্ভিস দেখুন',st1:'সম্পন্ন সার্ভিস',st1s:'ডেমো সংখ্যা পরে বসবে',st2:'নিবন্ধিত ব্যবহারকারী',st2s:'সারা সৌদি আরবে',st3:'সন্তুষ্টির হার',st3s:'গ্রাহকের মতামত থেকে',st4:'গড় ডেলিভারি সময়',st4s:'সাধারণ সার্ভিসের জন্য',svc_eye:'আমরা যা করি',svc_h:'আমাদের সার্ভিস',svc_p:'সৌদি আরবের বাসিন্দা ও কর্মীদের জন্য আমাদের ডকুমেন্ট সার্ভিসগুলো থেকে বেছে নিন।',free_eye:'কোনো চার্জ নেই · সাইন-আপ লাগবে না',free_h:'ফ্রি স্ট্যাটাস চেক',free_p:'কয়েক ট্যাপেই ফ্রি চেক শুরু করুন। ইকামা, বর্ডার বা পাসপোর্ট নম্বর দিন, পরের ধাপ আমরা বুঝিয়ে দেব।',print_eye:'ডকুমেন্ট প্রিন্ট',print_h:'প্রিন্ট ও তথ্য সার্ভিস',print_p:'দাম এখন ডেমো হিসেবে রাখা — অনুরোধ পাঠান, পেমেন্টের আগে চূড়ান্ত দাম আপনার সাথে নিশ্চিত করা হবে।',track_eye:'আগে অনুরোধ করেছেন?',track_h:'আপনার রিকোয়েস্ট ট্র্যাক করুন',track_p:'আপনার পাওয়া রিকোয়েস্ট আইডি ও ব্যবহৃত ফোন নম্বর দিন, ডকুমেন্টের অবস্থা জানিয়ে দেব।',track_id:'রিকোয়েস্ট আইডি',phone:'ফোন / হোয়াটসঅ্যাপ নম্বর',track_btn:'রিকোয়েস্ট ট্র্যাক করুন',why_h:'কেন আমাদের বেছে নেবেন',pay_eye:'নিরাপদ, সহজ ও পরিষ্কার',pay_h:'পেমেন্টের মাধ্যম',pay_p:'সৌদি আরব, বাংলাদেশ, ভারত ও অন্যান্য দেশের প্রবাসী ও পরিবারের জন্য সহজ পেমেন্টের ব্যবস্থা। আপনার অর্ডারের জন্য কোন মাধ্যম চলবে, পেমেন্টের আগে নিশ্চিত করা হবে।',faq_eye:'প্রশ্ন আছে?',faq_h:'সাধারণ প্রশ্নোত্তর',faq_p:'আমাদের সার্ভিস, ফ্রি চেক, প্রসেসিং সময় ও পেমেন্ট সম্পর্কে যা যা জানা দরকার।',cta_h:'শুরু করতে প্রস্তুত?',cta_p:'একটি সার্ভিস বেছে নিন, তথ্য পাঠান — আমাদের টিম দাম ও পরের ধাপ সরাসরি আপনার সাথে নিশ্চিত করবে।',foot_blurb:'সৌদি বাসিন্দা ও কর্মীদের জন্য ডকুমেন্ট প্রিন্ট ও স্ট্যাটাস চেকের সাহায্য — ইংরেজি, বাংলা ও আরবিতে।',foot_loc:'সৌদি আরব',foot_city:'শহর / ঠিকানা পরে বসবে',demo:'ডেমো',foot_account:'অ্যাকাউন্ট',foot_my:'আমার অ্যাকাউন্ট',foot_dash:'ড্যাশবোর্ড',foot_support:'সাপোর্ট',foot_legal:'আইনি',foot_refund:'রিফান্ড নীতি',foot_privacy:'গোপনীয়তা নীতি',foot_terms:'সেবার শর্তাবলি',foot_pay:'পেমেন্টের মাধ্যম:',rights:'সর্বস্বত্ব সংরক্ষিত।',tab_free:'ফ্রি চেক',tab_track:'ট্র্যাক',demo_tag:'ডেমো — তথ্য পরে বসবে',id_type:'আইডির ধরন',id_iqama:'ইকামা নম্বর',id_border:'বর্ডার নম্বর',id_passport:'পাসপোর্ট নম্বর',id_number:'নম্বর',note:'নোট (ঐচ্ছিক)',copy:'রিকোয়েস্টের তথ্য কপি করুন',check_now:'ফ্রি চেক করুন',request_now:'অনুরোধ করুন',need:'লাগবে',time:'প্রসেসিং সময় অনুরোধে নিশ্চিত হবে',price_req:'দাম অনুরোধে জানানো হবে'},
+ar:{nav_home:'الرئيسية',nav_services:'الخدمات',nav_free:'خدمات مجانية',nav_track:'تتبع الطلب',nav_faq:'الأسئلة الشائعة',free:'مجاني',signin:'تسجيل الدخول',getstarted:'ابدأ الآن',hero1:'خدمات المستندات',hero2:'الحكومية عبر الإنترنت',hero_lead:'اطلب خدمات الإقامة والجوازات والمطار والجواز والخروج النهائي والخروج والعودة من منزلك — خطوات واضحة وتعامل بعناية ودعم بلغتك.',browse:'تصفح الخدمات',st1:'خدمات منجزة',st1s:'رقم تجريبي سيضاف لاحقًا',st2:'مستخدمون مسجلون',st2s:'في جميع أنحاء السعودية',st3:'نسبة الرضا',st3s:'من آراء العملاء',st4:'متوسط وقت التسليم',st4s:'للخدمات العادية',svc_eye:'ماذا نقدم',svc_h:'خدماتنا',svc_p:'اختر من مجموعة خدمات المستندات للمقيمين والعمال في السعودية.',free_eye:'بدون رسوم · بدون تسجيل',free_h:'فحوصات الحالة المجانية',free_p:'ابدأ فحصًا مجانيًا بخطوات بسيطة. أدخل رقم الإقامة أو الحدود أو الجواز وسنرشدك للخطوة التالية.',print_eye:'طباعة المستندات',print_h:'خدمات الطباعة والمعلومات',print_p:'الأسعار تجريبية حاليًا — أرسل طلبك وسيتم تأكيد السعر النهائي معك قبل أي دفع.',track_eye:'طلبت من قبل؟',track_h:'تتبع طلبك',track_p:'أدخل رقم الطلب الذي استلمته ورقم الهاتف المستخدم وسنوضح لك حالة مستندك.',track_id:'رقم الطلب',phone:'رقم الهاتف / واتساب',track_btn:'تتبع الطلب',why_h:'لماذا تختارنا',pay_eye:'آمن وبسيط وواضح',pay_h:'طرق الدفع',pay_p:'طرق دفع مرنة للمغتربين والعائلات في السعودية وبنغلاديش والهند وغيرها. يتم تأكيد الخيارات المتاحة لطلبك قبل الدفع.',faq_eye:'لديك أسئلة؟',faq_h:'الأسئلة الشائعة',faq_p:'كل ما تحتاج معرفته عن خدماتنا والفحوصات المجانية وأوقات المعالجة وطرق الدفع.',cta_h:'جاهز للبدء؟',cta_p:'اختر خدمة وأرسل بياناتك وسيؤكد فريقنا السعر والخطوة التالية معك مباشرة.',foot_blurb:'مساعدة في طباعة المستندات وفحص الحالة للمقيمين والعمال في السعودية، بالإنجليزية والبنغالية والعربية.',foot_loc:'السعودية',foot_city:'المدينة / العنوان سيضاف لاحقًا',demo:'تجريبي',foot_account:'الحساب',foot_my:'حسابي',foot_dash:'لوحة التحكم',foot_support:'الدعم',foot_legal:'قانوني',foot_refund:'سياسة الاسترداد',foot_privacy:'سياسة الخصوصية',foot_terms:'شروط الخدمة',foot_pay:'خيارات الدفع:',rights:'جميع الحقوق محفوظة.',tab_free:'فحص مجاني',tab_track:'تتبع',demo_tag:'تجريبي — ستضاف التفاصيل لاحقًا',id_type:'نوع الهوية',id_iqama:'رقم الإقامة',id_border:'رقم الحدود',id_passport:'رقم الجواز',id_number:'الرقم',note:'ملاحظة (اختياري)',copy:'نسخ تفاصيل الطلب',check_now:'افحص مجانًا',request_now:'اطلب الآن',need:'يحتاج',time:'يُؤكد وقت المعالجة عند الطلب',price_req:'السعر عند الطلب'}
+};
+var lang='en';
+function t(k){return (I18N[lang]&&I18N[lang][k])||I18N.en[k]||k}
+
+/* render */
+function renderAll(){
+ document.getElementById('heroChecks').innerHTML=FREE.slice(0,6).map(function(f){
+  return '<button type="button" class="check-pill '+f.cp+'" data-free="'+f.id+'"><span class="dot"></span>'+esc(f.t[lang].replace(/ Check$/,''))+(lang==='en'?' Check':'')+'</button>'}).join('');
+ document.getElementById('freeMenu').innerHTML=FREE.map(function(f){
+  return '<a href="#free" data-free="'+f.id+'">'+esc(f.t[lang])+'<span class="freebadge">'+esc(t('free'))+'</span></a>'}).join('');
+ document.getElementById('linkGrid').innerHTML=PAID.slice(0,8).map(function(s,i){
+  return '<button type="button" class="link-card reveal" data-paid="'+s.id+'" style="transition-delay:'+(i%4*70)+'ms"><span class="tile">'+ICONS[s.icon]+'</span><h3>'+esc(s.t)+'</h3><p>'+esc(s.d)+'</p></button>'}).join('');
+ document.getElementById('freeGrid').innerHTML=FREE.map(function(f,i){
+  return '<button type="button" class="free-card '+f.cls+' reveal" data-free="'+f.id+'" style="transition-delay:'+(i%4*70)+'ms"><span class="tile">'+ICONS[f.icon]+'</span><h3>'+esc(f.t[lang])+'</h3><p>'+esc(f.d[lang])+'</p><span class="go">'+esc(t('check_now'))+' →</span></button>'}).join('');
+ document.getElementById('paidGrid').innerHTML=PAID.map(function(s,i){
+  return '<article class="paid-card reveal" style="transition-delay:'+(i%4*70)+'ms"><span class="tile">'+ICONS[s.icon]+'</span><h3>'+esc(s.t)+'</h3><p>'+esc(s.d)+'</p>'
+  +'<div class="meta"><span>'+ICONS.id.replace('<svg','<svg width="15" height="15"')+esc(t('need'))+': '+esc(s.need)+'</span><span>'+ICONS.clock.replace('<svg','<svg width="15" height="15"')+esc(t('time'))+'</span></div>'
+  +'<div class="paid-foot"><span class="price">— SAR</span><button type="button" class="req-btn" data-paid="'+s.id+'">'+esc(t('request_now'))+'</button></div></article>'}).join('');
+ document.getElementById('whyGrid').innerHTML=WHY.map(function(w,i){
+  return '<div class="reveal" style="transition-delay:'+(i*80)+'ms"><div class="ic">'+ICONS[w.icon]+'</div><h3>'+esc(w.t[lang])+'</h3><p>'+esc(w.d[lang])+'</p></div>'}).join('');
+ document.getElementById('payGrid').innerHTML=PAY.map(function(p,i){
+  return '<article class="pay-card reveal" style="transition-delay:'+(i%3*70)+'ms"><div class="pay-head"><span class="tile" style="background:var(--mint)">'+ICONS[p.icon]+'</span><div><h3>'+esc(p.t)+'</h3><small>'+esc(p.s)+'</small></div></div><p>'+esc(p.d)+'</p><div class="chips">'+p.chips.map(function(c){return '<span class="chip">'+esc(c)+'</span>'}).join('')+'</div></article>'}).join('');
+ document.getElementById('payNote').innerHTML=['Price confirmed before payment','No hidden charges','Receipt for every order'].map(function(x){
+  return '<span>'+ICONS.shield.replace('<svg','<svg width="17" height="17"')+esc(x)+'</span>'}).join('');
+ document.getElementById('faqList').innerHTML=FAQ.map(function(f){
+  return '<div class="faq reveal"><button type="button" aria-expanded="false">'+esc(f[0])+'<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></button><div class="ans"><p>'+esc(f[1])+'</p></div></div>'}).join('');
+ document.getElementById('footServices').innerHTML=
+   PAID.slice(0,6).map(function(s){return '<a href="#print">'+esc(s.t)+'</a>'}).join('')
+  +FREE.map(function(f){return '<a href="#free" class="free-link" data-free="'+f.id+'">'+esc(f.t[lang])+' ('+esc(t('free'))+')</a>'}).join('');
+ bindDynamic(); observeReveals();
+}
+function applyLang(l){
+ lang=l;document.body.className=l==='en'?'':l;
+ document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');
+ document.getElementById('langLabel').textContent=l==='en'?'English':l==='bn'?'বাংলা':'العربية';
+ document.querySelectorAll('.lang-menu button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+ document.querySelectorAll('[data-i18n]').forEach(function(el){el.textContent=t(el.dataset.i18n)});
+ renderAll();
+}
+/* modal */
+var overlay=document.getElementById('overlay'),current=null,lastSummary='';
+function openSheet(kind,item){
+ current={kind:kind,item:item};
+ var title=kind==='free'?item.t[lang]:item.t;
+ document.getElementById('sheetTitle').textContent=title;
+ document.getElementById('sheetSub').textContent=kind==='free'?item.d[lang]:(item.d+' '+t('need')+': '+item.need+'. '+t('price_req')+'.');
+ document.getElementById('sheetSubmit').textContent=kind==='free'?t('check_now'):t('request_now');
+ document.getElementById('idTypeWrap').style.display=kind==='free'?'':'none';
+ var n=document.getElementById('sheetNotice');n.className='notice';n.textContent='';
+ document.getElementById('copyBtn').style.display='none';
+ overlay.classList.add('open');document.body.style.overflow='hidden';
+ setTimeout(function(){document.getElementById('idNumber').focus()},60);
+}
+function closeSheet(){overlay.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('sheetClose').addEventListener('click',closeSheet);
+overlay.addEventListener('click',function(e){if(e.target===overlay)closeSheet()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSheet();closeMenus()}});
+document.getElementById('sheetForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ var num=document.getElementById('idNumber').value.trim(),phone=document.getElementById('reqPhone').value.trim(),
+     note=document.getElementById('reqNote').value.trim(),type=document.getElementById('idType').value,
+     n=document.getElementById('sheetNotice');
+ if(num.replace(/[\s-]/g,'').length<6){n.className='notice err show';n.textContent=lang==='bn'?'অনুগ্রহ করে সঠিক নম্বর দিন (কমপক্ষে ৬ অঙ্ক/অক্ষর)।':lang==='ar'?'يرجى إدخال رقم صحيح (٦ أحرف على الأقل).':'Please enter a valid number (at least 6 characters).';return}
+ if(phone.replace(/\D/g,'').length<7){n.className='notice err show';n.textContent=lang==='bn'?'অনুগ্রহ করে সঠিক ফোন / হোয়াটসঅ্যাপ নম্বর দিন।':lang==='ar'?'يرجى إدخال رقم هاتف / واتساب صحيح.':'Please enter a valid phone / WhatsApp number.';return}
+ var title=current.kind==='free'?current.item.t[lang]:current.item.t;
+ lastSummary='Service: '+title+'\n'+(current.kind==='free'?type+' number: '+num:'Number: '+num)+'\nPhone/WhatsApp: '+phone+(note?'\nNote: '+note:'');
+ n.className='notice info show';
+ n.textContent=lang==='bn'
+  ?'আপনার অনুরোধ তৈরি। এই ডেমো সাইটে অনলাইন চেক/অর্ডার এখনো যুক্ত হয়নি — হোয়াটসঅ্যাপ নম্বর বসানো হলে এই তথ্য সরাসরি পাঠানো যাবে। আপাতত নিচের বোতামে তথ্য কপি করে রাখুন।'
+  :lang==='ar'
+  ?'طلبك جاهز. الفحص/الطلب عبر الإنترنت غير متصل بعد في هذا الموقع التجريبي — عند إضافة رقم واتساب سيتم إرسال هذه التفاصيل مباشرة. يمكنك نسخها الآن من الزر أدناه.'
+  :'Your request is ready. Online checking/ordering is not connected on this demo site yet — once the WhatsApp number is added, these details will be sent directly. For now, copy them with the button below.';
+ document.getElementById('copyBtn').style.display='';
+});
+document.getElementById('copyBtn').addEventListener('click',function(){
+ var btn=this;
+ function done(){btn.textContent=lang==='bn'?'কপি হয়েছে ✓':lang==='ar'?'تم النسخ ✓':'Copied ✓';setTimeout(function(){btn.textContent=t('copy')},2200)}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastSummary).then(done).catch(done)}else{done()}
+});
+/* track */
+document.getElementById('trackForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ var id=document.getElementById('trackId').value.trim(),ph=document.getElementById('trackPhone').value.trim(),n=document.getElementById('trackNotice');
+ if(id.length<3||ph.replace(/\D/g,'').length<7){n.className='notice err show';n.textContent=lang==='bn'?'রিকোয়েস্ট আইডি ও সঠিক ফোন নম্বর দিন।':lang==='ar'?'أدخل رقم الطلب ورقم هاتف صحيح.':'Please enter your request ID and a valid phone number.';return}
+ n.className='notice info show';
+ n.textContent=lang==='bn'?'এই ডেমো সাইটে ট্র্যাকিং এখনো যুক্ত হয়নি। আসল সাইটে এখানে আপনার রিকোয়েস্টের অবস্থা দেখা যাবে। জরুরি হলে হোয়াটসঅ্যাপে যোগাযোগ করুন (নম্বর পরে বসবে)।'
+  :lang==='ar'?'التتبع غير متصل بعد في هذا الموقع التجريبي. في الموقع الحقيقي ستظهر هنا حالة طلبك.'
+  :'Tracking is not connected on this demo site yet. On the live site, your request status will appear here. For anything urgent, contact us on WhatsApp (number to be added).';
+});
+/* dynamic binds */
+function bindDynamic(){
+ document.querySelectorAll('[data-free]').forEach(function(el){el.onclick=function(e){e.preventDefault();closeMenus();var f=FREE.filter(function(x){return x.id===el.dataset.free})[0];if(f)openSheet('free',f)}});
+ document.querySelectorAll('[data-paid]').forEach(function(el){el.onclick=function(){var s=PAID.filter(function(x){return x.id===el.dataset.paid})[0];if(s)openSheet('paid',s)}});
+ document.querySelectorAll('.faq>button').forEach(function(btn){btn.onclick=function(){
+   var box=btn.parentElement,ans=box.querySelector('.ans'),open=box.classList.contains('open');
+   document.querySelectorAll('.faq.open').forEach(function(o){o.classList.remove('open');o.querySelector('.ans').style.maxHeight='0';o.querySelector('button').setAttribute('aria-expanded','false')});
+   if(!open){box.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';btn.setAttribute('aria-expanded','true')}
+ }});
+}
+/* menus */
+var freeDrop=document.getElementById('freeDrop'),langBox=document.getElementById('langBox'),mobileMenu=document.getElementById('mobileMenu');
+function closeMenus(){freeDrop.classList.remove('open');langBox.classList.remove('open');mobileMenu.classList.remove('open');
+ freeDrop.querySelector('button').setAttribute('aria-expanded','false');document.getElementById('burger').setAttribute('aria-expanded','false')}
+freeDrop.querySelector('button').addEventListener('click',function(e){e.stopPropagation();var o=freeDrop.classList.contains('open');closeMenus();if(!o){freeDrop.classList.add('open');this.setAttribute('aria-expanded','true')}});
+langBox.querySelector('button').addEventListener('click',function(e){e.stopPropagation();var o=langBox.classList.contains('open');closeMenus();if(!o)langBox.classList.add('open')});
+document.addEventListener('click',function(e){if(!e.target.closest('.drop,.lang')){freeDrop.classList.remove('open');langBox.classList.remove('open')}});
+document.querySelectorAll('.lang-menu button').forEach(function(b){b.addEventListener('click',function(){closeMenus();applyLang(b.dataset.lang)})});
+document.getElementById('burger').addEventListener('click',function(){var o=mobileMenu.classList.contains('open');closeMenus();if(!o){mobileMenu.classList.add('open');this.setAttribute('aria-expanded','true')}});
+mobileMenu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenus)});
+document.querySelectorAll('[data-auth]').forEach(function(b){b.addEventListener('click',function(){
+ current={kind:'paid',item:{t:t('getstarted'),d:lang==='bn'?'অ্যাকাউন্ট সিস্টেম পরে যুক্ত হবে। আপাতত আপনার তথ্য দিয়ে অনুরোধ শুরু করুন।':lang==='ar'?'سيتم ربط نظام الحسابات لاحقًا. ابدأ طلبك ببياناتك الآن.':'Accounts will be connected later. For now, start your request with your details.',need:'Iqama / passport number'}};
+ openSheet('paid',current.item);
+})});
+document.getElementById('waFloat').addEventListener('click',function(e){e.preventDefault();
+ current={kind:'paid',item:{t:'WhatsApp',d:lang==='bn'?'হোয়াটসঅ্যাপ নম্বর পরে বসানো হবে। আপাতত আপনার অনুরোধের তথ্য এখানে তৈরি করে কপি করে রাখুন।':lang==='ar'?'سيضاف رقم واتساب لاحقًا. جهّز تفاصيل طلبك هنا وانسخها الآن.':'The WhatsApp number will be added later. Prepare your request details here and copy them for now.',need:'Iqama / passport number'}};
+ openSheet('paid',current.item);
+});
+/* reveal */
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'}):null;
+function observeReveals(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){if(io)io.observe(el);else el.classList.add('in')})}
+document.getElementById('year').textContent=new Date().getFullYear();
+applyLang('en');
+</script>
+</body>
+</html>
